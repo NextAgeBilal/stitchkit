@@ -19,6 +19,7 @@
   .code input { flex: 1; min-width: 0; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--card); color: var(--ink); font: 14px ui-monospace, Consolas, monospace; }
   .code button { padding: 8px 14px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; font: inherit; cursor: pointer; }
   [hidden] { display: none !important; }
+  footer { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line); font-size: 0.85rem; }
 </style>
 </head>
 <body>
@@ -29,6 +30,9 @@
     <input id="code" readonly aria-label="Sign-in code">
     <button type="button" id="copy">Copy</button>
   </div>
+  <footer>
+    <p class="etsy-notice">The term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.</p>
+  </footer>
 </main>
 <script>
   // Etsy sends the seller here after they approve StitchKit (OAuth 2.0 with PKCE). This page only passes the
