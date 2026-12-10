@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>StitchKit Privacy Policy</title>
-<meta name="description" content="Privacy policy for StitchKit, a private Windows desktop app used by one seller for their own shop.">
+<meta name="description" content="Privacy policy for StitchKit, a Windows desktop app that sellers of digital cross stitch patterns run on their own computers.">
 <style>
   :root { --bg: #faf7f2; --ink: #2a2522; --muted: #6b625b; --line: #e4ddd3; --accent: #b4553f; --card: #ffffff; }
   @media (prefers-color-scheme: dark) {
@@ -28,24 +28,26 @@
 <main>
   <p><a href="./">← StitchKit</a></p>
   <h1>Privacy Policy</h1>
-  <p class="lead">Effective 13 November 2026 · updated to add Facebook and Instagram</p>
+  <p class="lead">Effective 10 December 2026 · updated for StitchKit being offered to other sellers</p>
 
   <div class="card">
-    <p>StitchKit is a private Windows desktop app. It is built and used by one seller to run their own shop of printable cross stitch patterns. It is not offered to anyone else, it has no server, and it has no user accounts. This policy explains what the app does with information from the services it connects to.</p>
+    <p>StitchKit is a Windows desktop app for sellers of digital cross stitch patterns, offered to a small group of sellers. Each seller installs it on their own computer and connects their own accounts. StitchKit has no server and no user accounts, so its maker never receives any seller's information. In this policy, "the seller" means the person using StitchKit on their own computer. This policy explains what the app does with information from the services it connects to.</p>
   </div>
 
   <h2>Services it connects to</h2>
   <p>StitchKit connects only to the seller's own accounts, through each service's official API, after the seller signs in and approves access with OAuth 2.0:</p>
   <ul>
-    <li><strong>Etsy:</strong> to read the seller's shop details and sections, create draft digital-download listings, and upload or update those listings' images, files, video, wording and price.</li>
+    <li><strong>Etsy:</strong> to read the seller's shop details, sections and active listings (titles, tags, views and favourites), create draft digital-download listings, and upload or update those listings' images, files, video, wording and price.</li>
     <li><strong>Pinterest:</strong> to list the seller's own boards and create pins on them, each with an image, title, description, alt text and a link to the matching listing in the seller's shop.</li>
     <li><strong>Facebook and Instagram (Meta):</strong> to list the Facebook Pages the seller manages, and to publish posts, photos, stories and videos to the seller's own Page and the Instagram Business account linked to it.</li>
+    <li><strong>Anthropic (optional):</strong> if the seller adds their own Anthropic API key, the seller's own listing text, pattern details and keyword ideas are sent to Anthropic's API to suggest wording, only when the seller presses a button for it. Nothing from Etsy is sent for training. The seller can also connect Claude Code on the same computer, which reads the seller's library through StitchKit and can only suggest changes; nothing changes until the seller approves it in the app.</li>
     <li><strong>GitHub:</strong> Instagram only accepts a picture from a public web address, so StitchKit briefly puts each picture it is about to post in a public GitHub repository owned by the seller, and deletes it once Instagram has fetched it. The picture is the one being published publicly anyway.</li>
   </ul>
 
   <h2>What information it uses</h2>
   <ul>
     <li>The seller's own account and shop details that each service returns (such as the shop name, sections and boards), so the seller can choose where things go.</li>
+    <li>The seller's own listings' titles, tags, views and favourites from Etsy, so the seller can see how each listing is doing over time. These are kept on the seller's computer and are deleted with the app's data.</li>
     <li>The seller's own content: pattern files, images, listing text and the posts the seller plans.</li>
     <li>Sign-in tokens from each service, so the app can act for the seller.</li>
   </ul>
@@ -54,8 +56,9 @@
   <h2>Where information is kept</h2>
   <ul>
     <li>Everything stays on the seller's own computer. Sign-in tokens and API secrets are encrypted with Windows' data protection, and are never included in the app's backups or export files.</li>
-    <li>Information is sent only to the service it belongs to, through that service's API (for example, a pin is sent only to Pinterest).</li>
-    <li>Nothing is sold, shared with third parties, or used for advertising.</li>
+    <li>Information is sent only to the service it belongs to, through that service's API (for example, a pin is sent only to Pinterest), or to Anthropic when the seller asks for AI writing help.</li>
+    <li>Each seller's information stays on their own computer. Sellers using StitchKit can't see each other's information, and StitchKit's maker can't see any of it.</li>
+    <li>Nothing is sold, shared with third parties, used for advertising, or used to train AI.</li>
   </ul>
 
   <h2>Buyers' information</h2>
@@ -72,9 +75,9 @@
   </ul>
 
   <h2 id="data-deletion">Data deletion instructions</h2>
-  <p>StitchKit keeps no data on any server, so there is nothing for anyone to request from us. Everything it holds about a connected account is on the seller's own computer:</p>
+  <p>StitchKit keeps no data on any server, so there is nothing for anyone to request from its maker. Everything it holds about a connected account is on the seller's own computer:</p>
   <ul>
-    <li>To delete it, open StitchKit → Settings, and press Disconnect for the service (Etsy, Pinterest, or Facebook and Instagram). That deletes its sign-in tokens from the computer; uninstalling StitchKit and deleting its data folder removes everything.</li>
+    <li>To delete it, open StitchKit → Settings, and press Disconnect for the service (Etsy, Pinterest, Facebook and Instagram, or Claude). That deletes its sign-in tokens from the computer; uninstalling StitchKit and deleting its data folder removes everything.</li>
     <li>To remove StitchKit's access on Facebook, go to Facebook Settings → Business integrations (or Apps and websites), find StitchKit and remove it. On Instagram: Settings → Website permissions → Apps and websites.</li>
     <li>Posts StitchKit published stay on Facebook, Instagram or Pinterest until the seller deletes them there.</li>
   </ul>

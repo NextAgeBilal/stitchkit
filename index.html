@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>StitchKit</title>
-<meta name="description" content="StitchKit: a private Windows desktop app for preparing and listing digital cross stitch patterns in one shop.">
+<meta name="description" content="StitchKit: a Windows desktop app that helps Etsy sellers of digital cross stitch patterns prepare, list and promote their patterns in their own shops.">
 <style>
   :root { --bg: #faf7f2; --ink: #2a2522; --muted: #6b625b; --line: #e4ddd3; --accent: #b4553f; --card: #ffffff; }
   @media (prefers-color-scheme: dark) {
@@ -27,10 +27,11 @@
 <body>
 <main>
   <h1>StitchKit</h1>
-  <p class="lead">A private Windows desktop app for preparing and listing digital cross stitch patterns.</p>
+  <p class="lead">A Windows desktop app for Etsy sellers of digital cross stitch patterns.</p>
 
   <div class="card">
-    <p>StitchKit is built and used by one seller to run their own shop of printable cross stitch patterns. It is not offered to other sellers, and there is nothing to sign up for or download here.</p>
+    <p>StitchKit was built by a cross stitch pattern seller to run their own Etsy shop, and is now offered to a small group of other sellers of digital cross stitch patterns. Each seller installs it on their own Windows computer and connects their own shop. StitchKit only ever works on the shop of the seller who signed in.</p>
+    <p>There is no account to create and nothing to sign up for on this site. To ask about using StitchKit, see <a href="#contact">Contact</a>.</p>
   </div>
 
   <h2>What it does</h2>
@@ -38,7 +39,16 @@
     <li>Turns a cross stitch chart into a ready listing kit: US Letter and A4 PDF patterns, listing images with alt text, and a short video.</li>
     <li>Writes the listing's title, description and tags on the seller's computer.</li>
     <li>Creates each new listing as a draft digital-download listing in the seller's own shop, with its images, files and video. The seller reviews and publishes every draft by hand.</li>
-    <li>Updates the seller's own listings when their wording, price, images or files change.</li>
+    <li>Updates the seller's own listings when their wording, price, images or files change, only when the seller asks it to.</li>
+    <li>Reads the seller's own shop sections and active listings (titles, tags, views and favourites) so the seller can see which listings are doing well and which need attention.</li>
+  </ul>
+
+  <h2>On Etsy</h2>
+  <ul>
+    <li>Uses only the official Etsy Open API v3. Each seller signs in with OAuth 2.0 (PKCE) and approves access to their own shop.</li>
+    <li>Never publishes, renews or deletes a listing on its own: drafts stay drafts until the seller publishes them on Etsy.</li>
+    <li>Doesn't read other sellers' shops, doesn't scrape Etsy and doesn't load Etsy pages.</li>
+    <li>Never stores buyers' names, addresses or contact details.</li>
   </ul>
 
   <h2>On Pinterest</h2>
@@ -57,12 +67,16 @@
 
   <h2 id="privacy">Privacy</h2>
   <ul>
-    <li>The app runs only on the seller's own computer. There is no server and no account.</li>
-    <li>It connects to the seller's shop through the official API, signing in with OAuth 2.0 (PKCE). The sign-in tokens are stored encrypted on that computer and are never sent anywhere else.</li>
-    <li>It doesn't collect, sell or share anyone's data, and it never stores buyers' names or addresses.</li>
-    <li>It doesn't scrape websites or access other shops.</li>
+    <li>The app runs only on each seller's own computer. There is no StitchKit server and no StitchKit account, so StitchKit's maker never receives any seller's data.</li>
+    <li>It connects to each service through its official API, signing in with OAuth 2.0. The sign-in tokens are stored encrypted on the seller's computer and are never sent anywhere else.</li>
+    <li>It doesn't collect, sell or share anyone's data, and nothing from Etsy is used to train AI.</li>
+    <li>Optional AI writing help sends the seller's own listing text to Anthropic only when the seller presses that button.</li>
+    <li>It doesn't scrape websites or access other sellers' shops.</li>
   </ul>
   <p>Read the full <a href="privacy.html">Privacy Policy</a>.</p>
+
+  <h2 id="contact">Contact</h2>
+  <p>Questions about StitchKit, or about using it in your shop, can be raised at <a href="https://github.com/NextAgeBilal/stitchkit/issues">github.com/NextAgeBilal/stitchkit/issues</a>.</p>
 
   <footer>
     <p class="etsy-notice">The term 'Etsy' is a trademark of Etsy, Inc. This application uses the Etsy API but is not endorsed or certified by Etsy, Inc.</p>
